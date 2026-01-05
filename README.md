@@ -84,6 +84,6 @@ root/
 ├── .env
 ├── package.json
 └── README.md
-
+```
 ## Developed with ❤️ by Chaitanya.
 *real-Time Gallery Interaction Task - 2026*
