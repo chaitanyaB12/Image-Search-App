@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useUserStore } from './store/useUserStore';
-import Header from './components/UI/Header';
-import Gallery from './components/Gallery/Gallery';
+import Header from './Components/UI/Header';
+import Gallery from './Components/Gallery/Gallery';
 
 
 export default function App() {
